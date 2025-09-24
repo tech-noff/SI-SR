@@ -16,6 +16,7 @@ We strongly recommend using Anaconda for environment management and running exam
 * NumPy
 * SciPy
 * Matplotlib
+* PySR
 
 ## Run example
 To run our examples, you can visit each corresponding files and run notebook in jupyter. The examples include:
