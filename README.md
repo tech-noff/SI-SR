@@ -1,20 +1,5 @@
 # SI-SR
 
-## Overview
-Discovering governing equations that describe the behaviour of dynamic systems is a crucial and challenging task in
-the fields of physics and engineering. This work introduces a novel symmetry-inspired symbolic regression (SI-SR)
-method for discovering the governing differential equations of spatio-temporal systems from noisy and sparse data. SI-
-SR uses deep neural networks for robust derivative estimation, symbolic regression for rich non-linear representations,
-and a symmetry method for recursively adjusting the candidate function library by identifying symmetry invariants in
-the underlying equation, thereby enabling the discovery of accurate and concise models. The method constructs sym-
-metric function libraries based on identified properties, distinguishing the intrinsic structure of the governing equations
-from redundant terms, while also adjusting the model coefficients. We demonstrate the effectiveness and robustness
-of our approach by identifying canonical partial differential equation systems with constant or variable coefficients
-under varying noise levels across multiple scientific fields. The resulting framework shows the capability of symmetry
-information in discovering concise and accurate models when data is noisy and scarce.
-This Repository provide the code and data for the following article
-* Symmetry-inspired learning of governing equations from noisy data
-
 ## Requirements
 ### Hardware requirements
 All tests were performed on a computer with 
